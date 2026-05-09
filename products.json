@@ -1,0 +1,17 @@
+[
+  {
+    "name": "laptop",
+    "price": 50000,
+    "inStock": true
+  },
+  {
+    "name": "mouse",
+    "price": 125000,
+    "inStock": false
+  },
+  {
+    "name": "usb",
+    "price": 5432,
+    "inStock": true
+  }
+]
